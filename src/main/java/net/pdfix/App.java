@@ -141,6 +141,13 @@ public class App {
                                         basePath + "/resources/make-accessible.json");
                 }
 
+                if (runTest("BatchCommandLog")) {
+                        BatchCommandLog.run(inputPath + "/test.pdf",
+                                        outputPath + "/BatchCommandLog.pdf",
+                                        inputPath + "/make-accessible.json",
+                                        outputPath + "/BatchCommandLog.log");
+                }
+
                 // if (runTest("OcrWithTesseract")) {
                 // OcrWithTesseract.run(inputPath + "/scanned.pdf",
                 // outputPath + "/OcrWithTesseract.pdf",
